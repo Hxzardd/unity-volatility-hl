@@ -1,0 +1,9 @@
+.env
+signals.json
+backtest_results.json
+format.txt
+scrape_signals.js
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
